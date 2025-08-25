@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naqsh Wardrobe</title>
+    <!-- Font Awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Google fonts link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap css link  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Css link  -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fav Icon  -->
+    <link rel="shortcut icon" href="images/fav icon.webp" type="image/x-icon">
+    <!-- AOS CSS Link  -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- header  -->
+    <header>
+        <div class="top-bar" id="mainTopBar">
+            <!-- toggle button  -->
+            <button id="asideToggleBtn" class="aside-toggle-btn">
+                <span>&#9776;</span>
+            </button>
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" class="input" placeholder="Search Pages...">
+                <div class="search-dropdown" id="dropdownLinks">
+                    <a href="index.html">Home</a>
+                    <a href="Mens-Collection.html">Mens Collection</a>
+                    <a href="tshirts.html">T-Shirts</a>
+                    <a href="Black Stripe.html">Black Stripe Polo</a>
+                    <a href="Purple Polo.html">Purple Polo</a>
+                    <a href="Grey Polo.html">Grey Polo</a>
+                    <a href="Teal Polo.html">Teal Polo</a>
+                    <a href="beige polo.html">Beige Polo</a>
+                    <a href="Dark Green Polo.html">Dark Green Polo</a>
+                    <a href="tradional.html">Kameez Shalwar</a>
+                    <a href="Midnight Majesty.html">Midnight Majesty</a>
+                    <a href="Royal Teal.html">Royal Teal</a>
+                    <a href="Noir Elegance.html">Noir Elegance</a>
+                    <a href="Desert Gold.html">Desert Gold</a>
+                    <a href="Ivory Grace.html">Ivory Grace</a>
+                    <a href="Ruby Heritage.html">Ruby Heritage</a>
+                    <a href="Mens_Accessories.html">Mens Accessories</a>
+                    <a href="Black cap.html">Black Cap</a>
+                    <a href="Dark green cap.html">Dark Green Cap</a>
+                    <a href="White cap.html">White Cap</a>
+                    <a href="Mystique Oud.html">Mystique Oud</a>
+                    <a href="prime oud.html">Prime Oud</a>
+                    <a href="Alpha Man.html">Alpha Man</a>
+                    <a href="Womens-Collection.html">Womens Collection</a>
+                    <a href="women-party.html">Party Wears</a>
+                    <a href="Nawal.html">Nawal</a>
+                    <a href="Ranya.html">Ranya</a>
+                    <a href="Zaina.html">Zaina</a>
+                    <a href="Zamia.html">Zamia</a>
+                    <a href="Lamia.html">Lamia</a>
+                    <a href="Mahi.html">Mahi</a>
+                    <a href="women-valvet.html">Velvet Suits</a>
+                    <a href="Aabroo.html">Aabroo</a>
+                    <a href="Kashmira.html">Kashmira</a>
+                    <a href="Lushka.html">Lushka</a>
+                    <a href="Noori.html">Noori</a>
+                    <a href="Rangoli.html">Rangoli</a>
+                    <a href="Zarifa.html">Zarifa</a>
+                    <a href="women-accessories.html">Womens Accessories</a>
+                    <a href="Bella Carryall.html">Bella Carryall</a>
+                    <a href="Classic Curve.html">Classic Curve</a>
+                    <a href="Grace Tote.html">Grace Tote</a>
+                    <a href="Paradise.html">Paradise</a>
+                    <a href="Juicy Couture.html">Juicy Couture</a>
+                    <a href="Unice.html">Unice</a>
+                    <a href="Gallery.html">Gallery</a>
+                    <a href="sale.html">Sale</a>
+                    <a href="Contact.html">Contact</a>
+                    <a href="terms-and-conditions.html">Terms & Conditions</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="shipping-policy.html">Shipping Policy</a>
+                    <a href="return-policy.html">Return Policy</a>
+                    <a href="Account.html">Account</a>
+                    <a href="About.html">About Us</a>
+                    <a href="#footer">News Letter</a>
+                </div>
+            </div>
+            <div class="icons">
+                <!-- cart icon  -->
+                <button class="icon-btn">
+                    <span>
+                        <a href="cart.html">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span id="cart-count"
+                                style="font-size:12px; background:red; color:white; border-radius:50%; padding:2px 6px; margin-left:2px;">0</span>
+                        </a>
+                    </span> </button>
+                <!-- acc icon  -->
+                <button class="icon-btn">
+                    <span><a href="Account.html"><i class="fa-solid fa-user"></i></a></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- aside bar  -->
+    <aside id="asideBar" class="aside-bar">
+        <div class="logo"><a href="index.html"><img src="images/logo.webp" alt="naqsh logo"></a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#new-arrivals">New Arrivals</a></li>
+                <li>
+                    <a href="#" onclick="toggleSubMenu('mens-submenu')">
+                        Mens Collection <i class="fa-solid fa-angle-down d-arrow"></i>
+                    </a>
+                    <ul class="sub-menu" id="mens-submenu">
+                        <li><a href="tshirts.html">T Shirts</a></li>
+                        <li><a href="tradional.html">Kameez Shalwar</a></li>
+                        <li><a href="Mens_Accessories.html">Accessories</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="#" onclick="toggleSubMenu('womens-submenu')">
+                        Womens Collection <i class="fa-solid fa-angle-down d-arrow"></i>
+                    </a>
+                    <ul class="sub-menu" id="womens-submenu">
+                        <li><a href="women-party.html">Party Wears</a></li>
+                        <li><a href="women-valvet.html">Velvet Suits</a></li>
+                        <li><a href="women-accessories.html">Accessories</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="sale.html">Sale</a></li>
+                <li><a href="Contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- hero section  -->
+    <section>
+        <div class="video-row">
+            <div class="video-part">
+                <video id="video1" src="images/womens/womens collection video.mp4" muted playsinline></video>
+            </div>
+            <div class="vid1-content">
+                <p>Womens Collection</p>
+                <a href="Womens-Collection.html">Shop now</a>
+            </div>
+            <div class="video-part">
+                <video id="video2" src="images/mens/mens collection video.mp4" muted playsinline></video>
+            </div>
+            <div class="vid2-content">
+                <p>Mens Collection</p>
+                <a href="Mens-Collection.html">Shop now</a>
+            </div>
+            <div class="brand-center">Naqsh</div>
+        </div>
+    </section>
+
+    <!-- slogan -->
+    <section>
+        <div class="slogan-main">
+            <div class="slogan" data-aos="fade-right">
+                <h1 class="heading">Naqsh Wardrobe</h1>
+                <p class="slogan-description">"Naqsh Wardrobe" offers elegant and stylish pieces made from the finest
+                    fabrics,
+                    perfect for those who
+                    appreciate quality and luxury.
+                    Here you’ll find a collection of dresses and outfits that blend luxury and comfort for every special
+                    occasion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- new arrivals  -->
+    <section>
+        <div class="new-arrivals" id="new-arrivals">
+            <h1 data-aos="fade-up">new arrivals</h1>
+        </div>
+        <div class="container mt-5">
+            <div class="row g-4">
+
+
+                <!-- product 0001 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/womens/Velvet Suits/Aabroo (1).webp" class="card-img-top" alt="0001 Img 1">
+                            <div class="overlay">
+                                <img src="images/womens/Velvet Suits/Aabroo (2).webp" class="card-img-top"
+                                    alt="0001 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Aabroo.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Aabroo</h5>
+                            <p class="card-text disc-price"><del>Rs.53,499.00</del> Rs.32,099.00</p>
+                            <div class="discount-tag">- 40%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0002 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/womens/Velvet Suits/Lushka (1).webp" class="card-img-top" alt="0002 Img 1">
+                            <div class="overlay">
+                                <img src="images/womens/Velvet Suits/Lushka (2).webp" class="card-img-top" alt="Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like2"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Lushka.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lushka</h5>
+                            <p class="card-text">Rs.34,499.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0003 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/womens/Velvet Suits/Kashmira (1).webp" class="card-img-top"
+                                alt="0003 Img 1">
+                            <div class="overlay">
+                                <img src="images/womens/Velvet Suits/Kashmira (2).webp" class="card-img-top"
+                                    alt="0003 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like3"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Kashmira.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Kashmira</h5>
+                            <p class="card-text">Rs.44,499.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0004 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/womens/Velvet Suits/Noori (1).webp" class="card-img-top" alt="0004 Img 1">
+                            <div class="overlay">
+                                <img src="images/womens/Velvet Suits/Noori (2).webp" class="card-img-top"
+                                    alt="0004 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like4"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Noori.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Noori</h5>
+                            <p class="card-text">Rs.53,499.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0005 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/womens/Velvet Suits/Rangoli (1).webp" class="card-img-top" alt="0005 Img 1">
+                            <div class="overlay">
+                                <img src="images/womens/Velvet Suits/Rangoli (2).webp" class="card-img-top"
+                                    alt="0005 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like5"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Rangoli.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Rangoli</h5>
+                            <p class="card-text">Rs.19,999.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0006 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/womens/Velvet Suits/Zarifa (1).webp" class="card-img-top" alt="0006 Img 1">
+                            <div class="overlay">
+                                <img src="images/womens/Velvet Suits/Zarifa (2).webp" class="card-img-top"
+                                    alt="0006 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like6"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Zarifa.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Zarifa</h5>
+                            <p class="card-text disc-price"><del>Rs.37,999.00</del> Rs.22,799.00</p>
+                            <div class="discount-tag">- 40%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-2">
+                <!-- product 0007 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/mens/tradional/1.webp" class="card-img-top" alt="0007 Img 1">
+                            <div class="overlay">
+                                <img src="images/mens/tradional/2.webp" class="card-img-top" alt="0007 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like7"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Midnight Majesty.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Midnight Majesty</h5>
+                            <p class="card-text">Rs.19,999.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0008 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/mens/tradional/3.webp" class="card-img-top" alt="0008 Img 1">
+                            <div class="overlay">
+                                <img src="images/mens/tradional/4.webp" class="card-img-top" alt="0008 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like8"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Royal Teal.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Royal Teal</h5>
+                            <p class="card-text disc-price"><del>Rs.5,999.00</del> Rs.3,599.00</p>
+                            <div class="discount-tag">- 40%</div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- product 0009 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/mens/tradional/7.webp" class="card-img-top" alt="0009 Img 1">
+                            <div class="overlay">
+                                <img src="images/mens/tradional/8.webp" class="card-img-top" alt="0009 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like9"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Desert Gold.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Desert Gold</h5>
+                            <p class="card-text">Rs.19,999.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0010 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/mens/casual/1.webp" class="card-img-top" alt="0007 Img 1">
+                            <div class="overlay">
+                                <img src="images/mens/casual/2.webp" class="card-img-top" alt="0007 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like7"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Black Stripe.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Black Stripe Polo</h5>
+                            <p class="card-text disc-price"><del>Rs.2,599.00</del> Rs.1,559.00</p>
+                            <div class="discount-tag">- 40%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0011 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/mens/casual/3.webp" class="card-img-top" alt="0011 Img 1">
+                            <div class="overlay">
+                                <img src="images/mens/casual/4.webp" class="card-img-top" alt="0011 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like11"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Purple Polo.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Purple Polo</h5>
+                            <p class="card-text">Rs.19,999.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- product 0012 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card" data-aos="zoom-in">
+                        <div class="img-parent">
+                            <img src="images/mens/casual/9.webp" class="card-img-top" alt="0012 Img 1">
+                            <div class="overlay">
+                                <img src="images/mens/casual/10.webp" class="card-img-top" alt="0012 Img 2">
+                            </div>
+                            <div class="center">
+                                <div class="like" id="like12"><i class="fa-regular fa-heart"></i></div>
+                                <a href="Dark Green Polo.html"><button class="view">Quick View</button></a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Dark Green Polo</h5>
+                            <p class="card-text">Rs.19,999.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="container-fluid footer" id="footer">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="social-media" data-aos="zoom-in">
+                    <!-- text  -->
+                    <h1 data-aos="fade-left" data-aos-delay="300">stay connected</h1>
+                    <p data-aos="fade-left" data-aos-delay="400" class="sm-text">Get in touch on our social media
+                        platforms to be informed of the latest Madam's Boutique
+                        updates.</p>
+                    <!-- location  -->
+                    <p data-aos="fade-left" data-aos-delay="500"><i class="fa-solid fa-location-dot sm-icons"></i> D-4
+                        Block H North Nazimabad Town, Karachi, Karachi City,
+                        Sindh 74700, Pakistan.</p>
+                    <!-- mail  -->
+                    <p data-aos="fade-left" data-aos-delay="600"><i class="fa-solid fa-envelope sm-icons"></i><a
+                            href="mailto:" target="_blank" rel="noopener noreferrer" class="mail"> example@gmail.com</a>
+                    </p>
+                    <!-- phone  -->
+                    <p data-aos="fade-left" data-aos-delay="700"><i class="fa-solid fa-phone sm-icons"></i> +92
+                        1234567890</p>
+                    <!-- icons  -->
+                    <p data-aos="fade-left" data-aos-delay="800"><a href="http://www.facebook.com" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-facebook sm-links"></i></a>
+                        <a href="http://www.instagram.com" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-instagram sm-links"></i></a>
+                        <a href="http://www.youtube.com" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-youtube sm-links"></i></a>
+                        <a href="https://x.com/?lang=en" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-x-twitter sm-links"></i></a>
+                    </p>
+                </div>
+            </div>
+            <!-- quick links -->
+            <div class="col-md-4">
+                <div class="quick-links" data-aos="zoom-in">
+                    <h1 data-aos="zoom-in" data-aos-delay="300">quick links</h1>
+                    <a data-aos="zoom-in" data-aos-delay="400" href="terms-and-conditions.html">terms and conditions</a>
+                    <a data-aos="zoom-in" data-aos-delay="500" href="privacy-policy.html">privacy policy</a>
+                    <a data-aos="zoom-in" data-aos-delay="600" href="shipping-policy.html">shipping policy</a>
+                    <a data-aos="zoom-in" data-aos-delay="700" href="return-policy.html">return policy</a>
+                    <a data-aos="zoom-in" data-aos-delay="800" href="Account.html">account</a>
+                    <a data-aos="zoom-in" data-aos-delay="900" href="About.html">about us</a>
+                    <a data-aos="zoom-in" data-aos-delay="1000" href="Contact.html">Contact us</a>
+                </div>
+            </div>
+
+            <!-- news letter -->
+            <div class="col-md-4">
+                <form action="" id="newsletter_form">
+                    <div class="newsletter" data-aos="zoom-in">
+                        <h1 data-aos="fade-right" data-aos-delay="300">newsletter</h1>
+                        <p data-aos="fade-right" data-aos-delay="400">Sign up to receive our latest updates about our
+                            products & promotions.</p>
+                        <input type="email" placeholder="Enter your email" id="email-input" data-aos="fade-right"
+                            data-aos-delay="500">
+                        <div data-aos="fade-right" data-aos-delay="600">
+                            <button type="button">Subscribe</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- copyright -->
+            <div class="copyright">
+                <p>© 2025 Naqsh Wardrobe | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+    <!-- bootstrap javascript link  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+
+    <!-- javascript link  -->
+    <!-- javascript link  -->
+    <script src="script.js"></script>
+
+    <!-- sweet alert script link  -->
+    <script src="sweet-alert.js"></script>
+
+    <!-- sweet alert link  -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- searchbar script link  -->
+    <script src="search-bar.js"></script>
+    <!-- searchbar script link  -->
+    <script src="search-bar.js"></script>
+
+    <!-- AOS JS Link  -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+    <!-- j query link  -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- update cart  -->
+    <script src="update_cart.js"></script>
+
+    <!-- sizes  -->
+    <script src="sizes.js"></script>
+
+    <!-- cart  -->
+    <script src="cart.js"></script>
+
+</html>
